@@ -1,0 +1,17 @@
+{
+  "name": "shopping-cart-project",
+  "version": "1.0.0",
+  "description": "Mini online store with Jest tests",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}
